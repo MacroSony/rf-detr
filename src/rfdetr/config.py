@@ -12,7 +12,7 @@ from typing import Any, ClassVar, Dict, List, Literal, Mapping, Optional, TypeAl
 import torch
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-EncoderName: TypeAlias = Literal["dinov2_windowed_small", "dinov2_windowed_base", "dinov2_registers_windowed_small"]
+EncoderName: TypeAlias = Literal["dinov2_windowed_small", "dinov2_windowed_base", "dinov2_registers_windowed_small", "dinov3_vits16"]
 
 
 def _detect_device() -> str:
